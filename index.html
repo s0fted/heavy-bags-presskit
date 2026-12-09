@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heavy Bags | Press Kit</title>
+<meta name="description" content="Press kit for Heavy Bags, a single-player, top-down heist game by solo developer s0fted. Factsheet, description, trailer, screenshots, logos, and key art.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Heavy Bags Press Kit">
+<meta property="og:title" content="Heavy Bags | Press Kit">
+<meta property="og:description" content="A single-player, top-down heist game. Pull up in your van, slip past security, and grab the cash. Get away quietly for a bonus or fight your way through a police cordon.">
+<meta property="og:url" content="https://s0fted.github.io/heavy-bags-presskit/">
+<meta property="og:image" content="https://s0fted.github.io/heavy-bags-presskit/images/keyart_1920x1080.jpg">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1080">
+<meta property="og:image:alt" content="Heavy Bags key art: a robber in a clown mask runs with two bags of cash past a police car">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Heavy Bags | Press Kit">
+<meta name="twitter:image" content="https://s0fted.github.io/heavy-bags-presskit/images/keyart_1920x1080.jpg">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="512x512" href="images/icon_512.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<style>
+  :root {
+    --bg: #16111b;
+    --panel: #211928;
+    --panel-2: #2b2134;
+    --line: #3a2d45;
+    --text: #ece7f1;
+    --muted: #b3a8bd;
+    --accent: #ff7a2e;
+    --accent-2: #ffa260;
+    --radius: 10px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent-2); }
+  a:hover { color: var(--accent); }
+  img { max-width: 100%; height: auto; display: block; }
+
+  /* Top bar */
+  .topbar {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(22, 17, 27, 0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  .topbar .wrap { display: flex; align-items: center; gap: 24px; padding-top: 10px; padding-bottom: 10px; }
+  .topbar .brand img { width: 92px; }
+  .topbar nav { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 14px; font-weight: 600; letter-spacing: .02em; }
+  .topbar nav a { color: var(--muted); text-decoration: none; }
+  .topbar nav a:hover { color: var(--accent); }
+
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+  /* Hero */
+  .hero { position: relative; background: #000; }
+  .hero img { width: 100%; max-height: 78vh; object-fit: cover; object-position: center; }
+  .hero-intro { padding: 36px 0 4px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 40px; }
+  .hero-intro .tagline { max-width: 640px; }
+  .hero-intro .tagline { font-size: 21px; line-height: 1.5; margin: 0 0 18px; }
+  .cta { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-block; padding: 11px 20px; border-radius: 8px;
+    font-weight: 700; text-decoration: none; font-size: 15px;
+  }
+  .btn-primary { background: var(--accent); color: #1a0f08; }
+  .btn-primary:hover { background: var(--accent-2); color: #1a0f08; }
+  .btn-ghost { border: 1px solid var(--line); color: var(--text); background: var(--panel); }
+  .btn-ghost:hover { border-color: var(--accent); color: var(--text); }
+
+  /* Sections */
+  section { padding: 44px 0 8px; scroll-margin-top: 60px; }
+  h2 {
+    font-size: 15px; text-transform: uppercase; letter-spacing: .14em;
+    color: var(--accent); margin: 0 0 18px; padding-bottom: 10px;
+    border-bottom: 2px solid var(--line);
+  }
+  h3 { font-size: 20px; margin: 26px 0 6px; }
+  p { margin: 0 0 14px; }
+  .muted { color: var(--muted); }
+
+  .layout { display: grid; grid-template-columns: 340px 1fr; gap: 40px; align-items: start; }
+
+  /* Factsheet */
+  .facts { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 6px 22px; }
+  .facts dl { margin: 0; }
+  .facts .row { padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .facts .row:last-child { border-bottom: 0; }
+  .facts dt { font-size: 12px; text-transform: uppercase; letter-spacing: .12em; color: var(--muted); font-weight: 700; }
+  .facts dd { margin: 2px 0 0; font-size: 16px; word-break: break-word; }
+
+  .lead { font-size: 19px; }
+  .about h3:first-child { margin-top: 0; }
+  ul.clean { padding-left: 20px; margin: 0 0 14px; }
+  ul.clean li { margin: 4px 0; }
+
+  /* Mechanics */
+  .mech { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 16px; }
+  .mech li {
+    background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--accent);
+    border-radius: 8px; padding: 10px 14px; font-size: 16px;
+  }
+
+  /* Trailer */
+  .video { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: var(--radius); overflow: hidden; background: #000; border: 1px solid var(--line); }
+  .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+  /* Galleries */
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .grid a { display: block; border-radius: 8px; overflow: hidden; border: 1px solid var(--line); background: var(--panel); }
+  .grid a img { transition: transform .2s ease; width: 100%; }
+  .grid a:hover img { transform: scale(1.02); }
+  .grid figure { margin: 0; }
+  .grid figcaption { font-size: 13px; color: var(--muted); padding: 6px 2px 0; }
+  .grid.gifs { grid-template-columns: repeat(3, 1fr); }
+
+  /* Assets */
+  .assets { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 14px; }
+  .asset { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .asset .thumb { height: 140px; display: flex; align-items: center; justify-content: center; background: var(--panel-2); border-radius: 6px; overflow: hidden; }
+  .asset .thumb img { max-height: 140px; width: auto; object-fit: contain; }
+  .asset .thumb.checker { background: repeating-conic-gradient(#3a3040 0% 25%, #2b2232 0% 50%) 50% / 20px 20px; }
+  .asset .name { font-weight: 700; font-size: 15px; }
+  .asset .meta { font-size: 13px; color: var(--muted); }
+  .asset a.dl { margin-top: auto; font-size: 14px; font-weight: 700; text-decoration: none; }
+
+  .download { background: linear-gradient(135deg, #3b2148, #23172b); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; }
+  .download p { margin: 0; }
+
+  .notes p { color: var(--muted); }
+  .notes blockquote { margin: 0 0 14px; padding: 12px 16px; background: var(--panel); border-left: 3px solid var(--accent); border-radius: 6px; color: var(--text); }
+
+  footer { margin-top: 56px; border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: 15px; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 10px 28px; align-items: center; justify-content: space-between; }
+
+  @media (max-width: 860px) {
+    .layout { grid-template-columns: 1fr; gap: 24px; }
+    .mech { grid-template-columns: 1fr; }
+    .grid.gifs { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 560px) {
+    body { font-size: 16px; }
+    .wrap { padding: 0 16px; }
+    .topbar nav { display: none; }
+    .hero img { max-height: none; }
+    .hero-intro { padding-top: 28px; }
+    .hero-intro .tagline { font-size: 18px; }
+    .grid, .grid.gifs { grid-template-columns: 1fr; }
+    .assets { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .asset .thumb { height: 110px; }
+    .asset .thumb img { max-height: 110px; }
+    section { padding-top: 34px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Heavy Bags"><img src="images/logo_web.png" alt="Heavy Bags"></a>
+    <nav aria-label="Sections">
+      <a href="#factsheet">Factsheet</a>
+      <a href="#description">Description</a>
+      <a href="#mechanics">Mechanics</a>
+      <a href="#trailer">Trailer</a>
+      <a href="#screenshots">Screenshots</a>
+      <a href="#logo-art">Logo &amp; Art</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <img src="images/keyart_1920x1080.jpg" width="1920" height="1080" alt="Heavy Bags key art: a robber in a clown mask runs with two bags of cash past a police car">
+</div>
+
+<main class="wrap">
+
+  <div class="hero-intro">
+    <div>
+      <p class="tagline">Getting into the bank is half the job. See how much you can get back out.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://store.steampowered.com/app/4666040/Heavy_Bags/?utm_source=presskit&amp;utm_medium=web&amp;utm_campaign=evergreen&amp;utm_content=hero">Wishlist on Steam</a>
+        <a class="btn btn-ghost" href="#download">Download press kit (.zip)</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="factsheet">
+    <div class="layout">
+      <div>
+        <h2>Factsheet</h2>
+        <div class="facts">
+          <dl>
+            <div class="row"><dt>Developer</dt><dd>s0fted (solo developer)</dd></div>
+            <div class="row"><dt>Based in</dt><dd>Barcelona, Spain</dd></div>
+            <div class="row"><dt>Release</dt><dd>2027 (Coming Soon on Steam)</dd></div>
+            <div class="row"><dt>Public demo</dt><dd>February 2027</dd></div>
+            <div class="row"><dt>Platforms</dt><dd>Windows, macOS</dd></div>
+            <div class="row"><dt>Languages</dt><dd>English, Russian, Simplified Chinese</dd></div>
+            <div class="row"><dt>Price</dt><dd>$4.99–$7.99</dd></div>
+            <div class="row"><dt>Steam</dt><dd><a href="https://store.steampowered.com/app/4666040/Heavy_Bags/?utm_source=presskit&amp;utm_medium=web&amp;utm_campaign=evergreen&amp;utm_content=factsheet">store.steampowered.com/app/4666040</a></dd></div>
+            <div class="row"><dt>Trailer</dt><dd><a href="https://youtu.be/CERcS_VKsiA">youtu.be/CERcS_VKsiA</a></dd></div>
+            <div class="row"><dt>Press contact</dt><dd><a href="mailto:softed.games@gmail.com">softed.games@gmail.com</a></dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <div id="description" class="about">
+        <h2>Description</h2>
+        <p class="lead">A single-player, top-down heist game. Pull up in your van, slip past security, and grab the cash. Get away quietly for a bonus or fight your way through a police cordon. Put the take into your hideout and seize the city from rival gangs.</p>
+
+
+        <h3>Fight your way in and out</h3>
+        <p>The alarm brings SWAT and armored units. Slow them with tripwires and mines, break them with grenades and armor-piercing rounds. Carry one sack and shoot one-handed, or take two and put the gun away.</p>
+
+        <h3>Crack the vault</h3>
+        <p>Before the alarm, the plan is yours: pick the front-door lock, and set up a back exit near the vault in advance for your getaway. Slip past guards and cameras, tie up civilians before they call the police, drill the vault. Leave unnoticed for a bonus.</p>
+
+        <h3>Take the city from rival gangs</h3>
+        <p>Rob banks, a jewelry house, and a cash depot. Buy businesses like a bar or a garage, or take them by force. Collect the income, fight off gang raids, and earn a second getaway van. Reputation opens up more of the city.</p>
+
+        <h3>Build your loadout</h3>
+        <p>Six weapons, each with its own trick: a shotgun blows locked doors open inside the bank, a sniper round goes through several targets. Fit silencers, scopes, grips, and magazines. Spend the take on skills.</p>
+
+        <h3>Key Features</h3>
+        <ul class="clean">
+          <li>Single-player, top-down heists in a stylized 3D city.</li>
+          <li>Five wanted levels of police response.</li>
+          <li>Daily events: guard shift changes, cash transit days, and more.</li>
+          <li>Pick an upgrade in the middle of a job.</li>
+          <li>Masks, outfits, and a hideout to upgrade.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="mechanics">
+    <h2>Key Mechanics</h2>
+    <ul class="mech">
+      <li>Guards and cameras spot you inside their vision cones.</li>
+      <li>Guards hear footsteps, so you sneak in with quiet steps.</li>
+      <li>Civilians call the police unless you tie them up in time.</li>
+      <li>You can prepare a back exit in advance.</li>
+      <li>Wanted level: five levels, police waves, and a cordon around the site.</li>
+      <li>Carrying bags: with one you shoot one-handed, with two your gun is away.</li>
+      <li>Weapons have their own tricks: the shotgun blows doors open, sniper rounds go through targets.</li>
+      <li>Attachments and ammo types.</li>
+      <li>Mines, tripwires, and grenades.</li>
+      <li>Pick an upgrade in the middle of a job.</li>
+      <li>Take districts and businesses from rival gangs.</li>
+      <li>Business income and defending against gang raids.</li>
+      <li>Daily events that change the job.</li>
+      <li>Skill progression.</li>
+    </ul>
+  </section>
+
+  <section id="trailer">
+    <h2>Trailer</h2>
+    <div class="video">
+      <iframe src="https://www.youtube-nocookie.com/embed/CERcS_VKsiA?rel=0" title="Heavy Bags trailer" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <p class="muted" style="margin-top:10px">Watch on YouTube: <a href="https://youtu.be/CERcS_VKsiA">youtu.be/CERcS_VKsiA</a></p>
+  </section>
+
+  <section id="screenshots">
+    <h2>Screenshots</h2>
+    <p class="muted">Click a screenshot to open the full 1920&times;1080 image. Lossless PNG originals are in the <a href="#download">press kit zip</a>.</p>
+    <div class="grid">
+      <a href="images/01-street-fight.jpg"><img src="images/01-street-fight_thumb.jpg" width="1280" height="720" loading="lazy" alt="Street fight outside the bank"></a>
+      <a href="images/02-arrival.jpg"><img src="images/02-arrival_thumb.jpg" width="1280" height="720" loading="lazy" alt="Arriving at the bank in the van"></a>
+      <a href="images/03-bank-entrance.jpg"><img src="images/03-bank-entrance_thumb.jpg" width="1280" height="720" loading="lazy" alt="Bank entrance"></a>
+      <a href="images/04-interior-fight.jpg"><img src="images/04-interior-fight_thumb.jpg" width="1280" height="720" loading="lazy" alt="Fight inside the bank"></a>
+      <a href="images/05-vault.jpg"><img src="images/05-vault_thumb.jpg" width="1280" height="720" loading="lazy" alt="Inside the vault"></a>
+      <a href="images/06-getaway-van.jpg"><img src="images/06-getaway-van_thumb.jpg" width="1280" height="720" loading="lazy" alt="Getaway van"></a>
+      <a href="images/07-city-map.jpg"><img src="images/07-city-map_thumb.jpg" width="1280" height="720" loading="lazy" alt="City map"></a>
+      <a href="images/08-hideout.jpg"><img src="images/08-hideout_thumb.jpg" width="1280" height="720" loading="lazy" alt="Hideout"></a>
+    </div>
+
+    <h3>GIFs</h3>
+    <div class="grid gifs">
+      <figure><a href="images/1_vault.gif"><img src="images/1_vault.gif" width="480" height="268" loading="lazy" alt="GIF: cracking the vault"></a><figcaption>Crack the vault</figcaption></figure>
+      <figure><a href="images/2_escape.gif"><img src="images/2_escape.gif" width="480" height="268" loading="lazy" alt="GIF: escaping with the bags"></a><figcaption>Fight your way out</figcaption></figure>
+      <figure><a href="images/5_city.gif"><img src="images/5_city.gif" width="480" height="268" loading="lazy" alt="GIF: the city map"></a><figcaption>Take the city</figcaption></figure>
+      <figure><a href="images/4_loadout_shop.gif"><img src="images/4_loadout_shop.gif" width="480" height="292" loading="lazy" alt="GIF: loadout shop"></a><figcaption>Loadout shop</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="logo-art">
+    <h2>Logo &amp; Art</h2>
+    <div class="assets">
+      <div class="asset">
+        <div class="thumb checker"><img src="images/logo_web.png" width="640" height="335" alt="Heavy Bags logo"></div>
+        <div class="name">Logo</div><div class="meta">PNG, transparent, 1553&times;812</div>
+        <a class="dl" href="images/heavy_bags_logo.png" download>Download</a>
+      </div>
+      <div class="asset">
+        <div class="thumb"><img src="images/icon_512.png" width="512" height="512" loading="lazy" alt="Heavy Bags icon"></div>
+        <div class="name">Icon</div><div class="meta">PNG, 512&times;512</div>
+        <a class="dl" href="images/icon_512.png" download>Download</a>
+      </div>
+      <div class="asset">
+        <div class="thumb"><img src="images/cover_1232x706.jpg" width="1232" height="706" loading="lazy" alt="Heavy Bags horizontal cover"></div>
+        <div class="name">Cover</div><div class="meta">JPG, 1232&times;706</div>
+        <a class="dl" href="images/cover_1232x706.jpg" download>Download</a>
+      </div>
+      <div class="asset">
+        <div class="thumb"><img src="images/cover_vertical_600x900.jpg" width="600" height="900" loading="lazy" alt="Heavy Bags vertical cover"></div>
+        <div class="name">Vertical cover</div><div class="meta">JPG, 600&times;900</div>
+        <a class="dl" href="images/cover_vertical_600x900.jpg" download>Download</a>
+      </div>
+      <div class="asset">
+        <div class="thumb"><img src="images/keyart_1920x1080.jpg" width="1920" height="1080" loading="lazy" alt="Heavy Bags key art"></div>
+        <div class="name">Key art</div><div class="meta">JPG, 1920&times;1080</div>
+        <a class="dl" href="images/keyart_1920x1080.jpg" download>Download</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="download">
+    <h2>Download All</h2>
+    <div class="download">
+      <p>Logo, icon, covers, key art, and all eight screenshots (lossless PNG) in one archive.</p>
+      <a class="btn btn-primary" href="heavy_bags_presskit.zip" download>heavy_bags_presskit.zip (15.0 MB)</a>
+    </div>
+  </section>
+
+  <section id="notes" class="notes">
+    <h2>Credits &amp; Notes</h2>
+    <p>Art uses Synty Studios assets; animations by Quaternius.</p>
+    <p>AI disclosure:</p>
+    <blockquote>The game’s code was written using generative AI. Some sound effects were created with generative AI during development, edited by the developer, and included in the game as prerecorded audio. The Steam store page text was also drafted with generative AI.</blockquote>
+  </section>
+
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div>Press contact: <a href="mailto:softed.games@gmail.com">softed.games@gmail.com</a></div>
+    <div><a href="https://store.steampowered.com/app/4666040/Heavy_Bags/?utm_source=presskit&amp;utm_medium=web&amp;utm_campaign=evergreen&amp;utm_content=footer">Heavy Bags on Steam</a></div>
+    <div>&copy; 2026 s0fted</div>
+  </div>
+</footer>
+
+</body>
+</html>
